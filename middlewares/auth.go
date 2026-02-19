@@ -1,9 +1,9 @@
 package middlewares
 
 import (
-	"auth/utils"
 	"net/http"
 	"strings"
+	"vastra/utils"
 
 	"github.com/gin-gonic/gin"
 )
